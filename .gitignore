@@ -1,0 +1,21 @@
+# node_modules
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# environments
+.env
+.env.*
+backend/.env
+frontend/.env
+*.env
+
+# build
+dist/
+build/
+backend/dist/
+frontend/dist/
+
+# misc
+.DS_Store
+*.log

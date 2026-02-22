@@ -1,0 +1,40 @@
+{
+  "farmers": [
+    {
+      "id": 1,
+      "name": "Saranya A",
+      "phone": "+918590986738",
+      "address": "Monnumukku,Attingal",
+      "location": "Trivandrum",
+      "land_size": 50,
+      "crop_type": "rice",
+      "ph_level": 5.7,
+      "nitrogen_level": 60,
+      "created_at": "2026-02-22T10:48:28.985Z"
+    },
+    {
+      "id": 2,
+      "name": "Saranya A",
+      "phone": "+918590986738",
+      "address": "Monnumukku,Attingal",
+      "location": "Trivandrum",
+      "land_size": 50,
+      "crop_type": "rice",
+      "ph_level": 7.6,
+      "nitrogen_level": 87,
+      "created_at": "2026-02-22T10:48:39.641Z"
+    },
+    {
+      "id": 3,
+      "name": "Anandhu ",
+      "phone": "9947148767",
+      "address": "Mavelikara,Attingal",
+      "location": "Kulanjikarazhama",
+      "land_size": 100,
+      "crop_type": "rice",
+      "ph_level": 7,
+      "nitrogen_level": 58,
+      "created_at": "2026-02-22T10:55:11.225Z"
+    }
+  ]
+}
